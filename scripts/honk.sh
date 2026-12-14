@@ -35,10 +35,10 @@ else
 
     # 下载核心文件
     curl -fsSL --retry 3 -o /tmp/honk-core.tar.gz \
-      "https://github.com/daeuniverse/honk/releases/download/v0.1.0-beta.6/honk-core-v0.1.0-beta.6-aarch64-unknown-linux-musl-stock-native-api.tar.gz"
+      "https://github.com/daeuniverse/honk/releases/download/debug.2026.12.14.1/honk-core-debug-aarch64-unknown-linux-musl-stock-native-api.tar.gz"
     
     # 校验完整性
-    echo "be9152ee2034be834200af2abb1bbc9616210d94b948eafa8680f77d87be88a7  /tmp/honk-core.tar.gz" | sha256sum -c - || die "SHA256 校验失败"
+    echo "5b7043b7d93a0f9a76b28580470309723ab463f3da4c6240ebd9270a9d492fa0  /tmp/honk-core.tar.gz" | sha256sum -c - || die "SHA256 校验失败"
 
     # 解压并提取
     rm -rf /tmp/honkpkg && mkdir -p /tmp/honkpkg
